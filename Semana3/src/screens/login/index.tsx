@@ -52,7 +52,7 @@ const Login: React.FC<LoginProps> = ({ onLogin }) => {
         />
         <button type="submit">Entrar</button>
       </form>
-      <button onClick={() => navigate("/register")}>Criar Conta</button> {/* Redireciona para a nova tela de cadastro */}
+      <button onClick={() => navigate("/register")}>Criar Conta</button> 
       {error && <p style={{ color: "red" }}>{error}</p>}
     </div>
   );

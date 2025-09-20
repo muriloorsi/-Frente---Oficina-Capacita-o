@@ -9,5 +9,5 @@ export default defineConfig({
       '/api': 'http://localhost:3001'
     }
   },
-  root: './' // Esta linha informa ao Vite que a raiz do projeto é a pasta atual (Semana3/)
+  root: './' 
 })

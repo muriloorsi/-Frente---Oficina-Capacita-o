@@ -26,7 +26,6 @@ const Home: React.FC<HomeProps> = ({ username, onLogout }) => {
 
   return (
     <div>
-      {/* Mensagem especial para o admin */}
       {username === "admin" ? (
         <h2>Parabéns, você encontrou a primeira pista!</h2>
       ) : (

@@ -21,7 +21,7 @@ const Register: React.FC = () => {
 
       if (res.ok && data.success) {
         alert("Usuário criado com sucesso! Agora faça login.");
-        navigate("/"); // Redirecionamento automático
+        navigate("/"); 
       } else {
         setError(data.error || "Erro ao registrar");
       }

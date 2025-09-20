@@ -20,7 +20,7 @@ const users = [];
 
 // Create admin user with 8-digit numeric password (CTF target)
 const ADMIN_USERNAME = 'admin';
-const ADMIN_PASSWORD = '12345678'; // senha genérica de 8 dígitos
+const ADMIN_PASSWORD = '12345678'; 
 users.push({ username: ADMIN_USERNAME, password: ADMIN_PASSWORD });
 
 // Middlewares

@@ -22,7 +22,7 @@ function App() {
     <Router>
       <Routes>
         <Route path="/" element={<Login onLogin={handleLogin} />} />
-        <Route path="/register" element={<Register />} /> {/* Nova Rota */}
+        <Route path="/register" element={<Register />} /> 
         <Route
           path="/home"
           element={<Home username={username} onLogout={handleLogout} />}
